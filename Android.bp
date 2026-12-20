@@ -1,5 +1,5 @@
 android_app {
-    name: "AxWallpaperEffects",
+    name: "YugenWallpaperEffects",
     srcs: ["src/**/*.kt"],
     resource_dirs: ["res"],
     asset_dirs: ["assets"],
@@ -7,9 +7,9 @@ android_app {
     privileged: true,
     certificate: "platform",
     system_ext_specific: true,
-    min_sdk_version: "36",
+    min_sdk_version: "37",
     required: [
-        "privapp-permissions-axwallpapereffects",
+        "privapp-permissions-yugenwallpapereffects",
     ],
     static_libs: [
         "ax_utils",
@@ -37,9 +37,9 @@ android_app {
 }
 
 prebuilt_etc {
-    name: "privapp-permissions-axwallpapereffects",
+    name: "privapp-permissions-yugenwallpapereffects",
     system_ext_specific: true,
-    src: "privapp-permissions-axwallpapereffects.xml",
+    src: "privapp-permissions-yugenwallpapereffects.xml",
     sub_dir: "permissions",
     filename_from_src: true,
 }
